@@ -436,9 +436,29 @@
   color: #bfdbfe;
   text-decoration: none;
   font-size: 0.95rem;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
 }
 
 .forgot-link:hover {
+  text-decoration: underline;
+}
+
+.request-access {
+  color: #bfdbfe;
+  text-decoration: none;
+  font-size: 0.95rem;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.request-access:hover {
   text-decoration: underline;
 }
 

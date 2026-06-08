@@ -216,7 +216,7 @@ function App() {
                 />
                 Remember this device
               </label>
-              <a href="#" className="forgot-link">Forgot password?</a>
+              <button type="button" className="forgot-link">Forgot password?</button>
             </div>
 
             <button type="submit" className="submit-button">
@@ -225,7 +225,7 @@ function App() {
           </form>
 
           <div className="support-note">
-            New to the job centre? <a href="#">Request access</a> or contact career services.
+            New to the job centre? <button type="button" className="request-access">Request access</button> or contact career services.
           </div>
         </main>
       </div>
